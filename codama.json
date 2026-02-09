@@ -1,0 +1,22 @@
+{
+    "idl": "./anchor/target/idl/crud.json",
+    "before": [],
+    "scripts": {
+        "js": {
+            "from": "@codama/renderers-js",
+            "args": [
+                "./app/anchor/generated"
+            ]
+        },
+        "rust": {
+            "from": "@codama/renderers-rust",
+            "args": [
+                "./app/anchor/generated/rust/src/generated",
+                {
+                    "crateFolder": "./app/anchor/generated/rust",
+                    "formatCode": true
+                }
+            ]
+        }
+    }
+}
