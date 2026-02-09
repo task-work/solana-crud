@@ -6,7 +6,7 @@
 import { useState } from "react";
 import { useWalletConnection, useSendTransaction } from "@solana/react-hooks";
 import { getProgramDerivedAddress, getAddressEncoder, type Address } from "@solana/kit";
-import { getCreateJournalEntryInstructionDataEncoder, getDeleteJournalEntryInstructionDataEncoder } from "../anchor/generated";
+import { getCreateJournalEntryInstructionDataEncoder } from "../anchor/generated";
 import { CRUD_PROGRAM_ADDRESS } from "../generated/crud";
 import { Button } from "@/components/ui/button";
 

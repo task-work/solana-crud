@@ -37,12 +37,17 @@ Open [http://localhost:3000](http://localhost:3000), connect your wallet, and in
 ```
 ├── app/
 │   ├── components/
-│   │   ├── providers.tsx      # Solana client setup
-│   │   └── vault-card.tsx     # Vault deposit/withdraw UI
-│   ├── generated/vault/       # Codama-generated program client
+│   │   ├── providers.tsx        # Solana client setup
+│   │   └── crud-card.tsx        # CRUD UI
+│   │   └── journal_form.tsx     # create journal component
+│   │   └── journal_list.tsx     # show journal list component and update/delete button
+│   ├── anchor/
+│   │   ├── generated            # Codama-generated program client
+│   │   ├── run-time             # anchor IDL and Type file
+│   ├── generated/       # Codama-generated program client (delete)
 │   └── page.tsx               # Main page
 ├── anchor/                    # Anchor workspace
-│   └── programs/vault/        # Vault program (Rust)
+│   └── programs/crud/        # CRUD program (Rust)
 └── codama.json                # Codama client generation config
 ```
 
